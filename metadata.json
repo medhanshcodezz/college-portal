@@ -1,0 +1,6 @@
+{
+  "name": "College Portal",
+  "description": "An interactive, adaptive College Information Portal utilizing advanced WebView integration, Javascript-Android bridges, local Room database bookmarking, and custom notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
